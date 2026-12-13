@@ -1,0 +1,26 @@
+{
+  "name": "Leo", "shirt": "#2f7bff", "count": 20, "reps": 900, "years": 1,
+  "duration": 22.5, "captionColor": "#7dff6b",
+  "shots": [
+    {"at": 0, "scene": "aerial"},
+    {"at": 2.8, "scene": "timer"},
+    {"at": 5.0, "scene": "hero"},
+    {"at": 6.9, "scene": "gym", "id": 0},
+    {"at": 9.1, "scene": "shrug"},
+    {"at": 10.6, "scene": "gym", "id": 5},
+    {"at": 14.0, "scene": "coins"},
+    {"at": 17.3, "scene": "gym", "id": 5, "sunset": true}
+  ],
+  "lines": [
+    [0, "In this town, taxes are paid in pull-ups."],
+    [2.8, "Tax day ends in two minutes."],
+    [5.0, "I'm Leo. I owe fifty."],
+    [6.9, "I did three. My arms quit."],
+    [9.1, "Forty-seven short."],
+    [10.6, "So Grandma paid for me."],
+    [12.4, "Nine hundred pull-ups."],
+    [14.0, "She overpaid so much, every pet got a refund."],
+    [17.3, "Now she's paying next year's taxes."],
+    [20.3, "Nobody tell her."]
+  ]
+}
