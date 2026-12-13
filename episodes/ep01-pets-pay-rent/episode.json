@@ -1,0 +1,30 @@
+{
+  "name": "Max", "shirt": "#ff5fa2", "count": 20, "reps": 300, "years": 5,
+  "duration": 24, "captionColor": "#ffeb44",
+  "shots": [
+    {"at": 0, "scene": "street"},
+    {"at": 2.8, "scene": "hero"},
+    {"at": 4.6, "scene": "pitch", "id": 0, "food": "carrot"},
+    {"at": 6.4, "scene": "pet", "pet": "frog", "coins": true},
+    {"at": 9.9, "scene": "pitch", "id": 5, "food": "steak"},
+    {"at": 11.4, "scene": "flight", "food": "steak"},
+    {"at": 13.1, "scene": "walk"},
+    {"at": 14.2, "scene": "door"},
+    {"at": 15.5, "scene": "reward"},
+    {"at": 16.9, "scene": "pool"},
+    {"at": 18.0, "scene": "rest"},
+    {"at": 19.4, "scene": "pitch", "id": 5, "food": "burger"},
+    {"at": 20.5, "scene": "flight", "food": "burger"},
+    {"at": 21.4, "scene": "clouds"}
+  ],
+  "lines": [
+    [0, "In this town, pets pay you rent."],
+    [2.8, "I'm Max. I tossed a carrot out the window."],
+    [6.4, "A frog moved in and paid me in gold."],
+    [9.9, "Then Grandma threw a steak over the mountain."],
+    [13.1, "A lion knocked on our door."],
+    [15.5, "He pays double."],
+    [16.9, "I haven't done chores in five years."],
+    [19.4, "Now she's aiming a burger at the moon."]
+  ]
+}
